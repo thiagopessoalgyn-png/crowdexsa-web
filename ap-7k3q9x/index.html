@@ -1,0 +1,466 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Crowdex SA</title><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap"><style>*{margin:0}html,body{height:100%;background:#000;overflow:hidden}body{font:32px/1.2 sans-serif;cursor:default}
+#st{position:fixed;left:50%;top:50%;width:1920px;height:1080px;transform-origin:0 0}
+#st>section{position:absolute;left:0;top:0;width:1920px!important;height:1080px!important;overflow:hidden!important;box-sizing:border-box!important;isolation:isolate;display:none}
+#st>section.on{display:block;animation:sfade .45s ease both}
+@keyframes sfade{from{opacity:0}to{opacity:1}}
+h1{font-size:96px;font-weight:600}h2{font-size:64px;font-weight:600}h3{font-size:44px;font-weight:600}
+p,li,h1,h2,h3{overflow-wrap:break-word;text-wrap:pretty}
+#pg{position:fixed;right:18px;bottom:12px;font:14px Inter,Arial,sans-serif;color:#6E6E86;opacity:.7}
+@media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}section{padding:128px 128px 160px;background:#0A0A12;color:#F4F4F8;font-family:'Inter',Arial,sans-serif;box-sizing:border-box;overflow:hidden}
+section.alt{background:#13131E}
+section.accent{background:#BFF549;color:#0B0B14;padding:128px}
+section.cover{padding:128px}
+h1,h2,h3,p{margin:0}
+h1,h2,h3,.wm,.eyebrow,.n,.big-n,.lt{font-family:'Inter Tight',Arial,sans-serif}
+.eyebrow{font-size:24px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#BFF549;margin-bottom:28px}
+.eyebrow.dark{color:#0B0B14}
+h2{font-size:80px;font-weight:700;line-height:1.08;letter-spacing:-.03em;color:#F4F4F8}
+h3{font-size:32px;font-weight:700;line-height:1.2;letter-spacing:-.01em;color:#F4F4F8}
+.lead{font-size:32px;line-height:1.4;color:#B4B4C8;margin-top:36px}
+.lead.dark{color:#0B0B14;font-weight:600}
+.d{font-size:24px;line-height:1.4;color:#B4B4C8}
+.wm{font-size:136px;font-weight:800;letter-spacing:-.035em;line-height:1;color:#F4F4F8}
+.wm.big{font-size:136px}
+.wm.sm{font-size:44px}
+.wm .x{color:#7B61FF}
+.tag{font-size:44px;line-height:1.25;color:#F4F4F8;margin-top:28px}
+.sub{font-size:24px;color:#9C9CB2;margin-top:28px;letter-spacing:.04em}
+.foot{position:absolute;left:128px;bottom:64px;width:900px;font-size:24px;color:#6E6E86}
+.center{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;text-align:center}
+.center.left-al{align-items:flex-start;text-align:left}
+.state{font-size:80px;line-height:1.12;color:#0B0B14;max-width:1500px}
+.split{display:flex;gap:80px;height:100%;align-items:center}
+.left{flex:1;min-width:0}
+.left.mid{display:flex;justify-content:center;align-items:center}
+.right{flex:1;min-width:0}
+.stack{flex:1;min-width:0;display:flex;flex-direction:column;gap:16px}
+.stack.tight{margin-top:36px;gap:14px}
+.card{display:flex;gap:24px;align-items:flex-start;padding:26px 30px;border-radius:24px;background:#1A1A29;border:2px solid #2A2A3D;box-sizing:border-box}
+section.alt .card{background:#0F0F19}
+.card.col{flex-direction:column;gap:14px;flex:1;padding:36px}
+.card .ct{flex:1;min-width:0}
+.card h3{margin-bottom:8px}
+.n{font-size:32px;font-weight:800;color:#9C9CB2;min-width:92px;line-height:1.2}
+.n.lime,.card.col .n{color:#BFF549}
+.n.vio{color:#A08EFF}
+.row3{display:flex;gap:32px;margin-top:56px}
+.punch{font-size:44px;font-weight:700;font-family:'Inter Tight',Arial,sans-serif;color:#BFF549;margin-top:44px;letter-spacing:-.02em}
+.big-n{font-size:80px;font-weight:800;letter-spacing:-.03em;line-height:1;color:#BFF549;margin-bottom:10px;white-space:nowrap}
+.card.stat{padding:44px}
+.card.stat .big-n{font-size:96px}
+.chips{display:flex;gap:8px;margin-top:28px}
+.chip{font-size:24px;font-weight:600;white-space:nowrap;padding:10px 12px;border-radius:999px;border:2px solid #2A2A3D;color:#F4F4F8}
+.chip.c1{background:#7B61FF;border-color:#7B61FF;color:#0B0B14}
+.chip.c2{background:#BFF549;border-color:#BFF549;color:#0B0B14}
+.chip.c3{background:#0A0A12}
+.flow{display:flex;align-items:center;gap:28px;margin-top:44px}
+.lane{flex:1;display:flex;flex-direction:column;gap:12px}
+.lt{font-size:24px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#9C9CB2;margin-bottom:4px}
+.node{padding:16px 24px;border-radius:18px;background:#0F0F19;border:2px solid #2A2A3D}
+.node h3{font-size:28px}
+.hub{width:330px;display:flex;flex-direction:column;align-items:center;gap:14px;padding:36px 20px;border-radius:32px;background:#0A0A12;border:2px solid #7B61FF;text-align:center;box-sizing:border-box}
+.arr{width:84px;height:44px;flex:none}
+.mesh{position:absolute;left:0;top:0;width:1920px;height:1080px;animation:fadein 1.4s ease-out both}
+.md{position:absolute;border-radius:50%;background:#5A5A6E}
+.md.v{background:#7B61FF}
+.md.tw{animation:tw 3.6s ease-in-out infinite alternate}
+.md.tw.b{animation-duration:4.8s;animation-delay:-1.5s}
+@keyframes tw{from{opacity:.03}}
+@keyframes fadein{from{opacity:0}}
+.biglogo{position:absolute;left:1140px;top:240px;width:600px;height:600px}
+.biglogo .logo{margin:0}
+.ring{position:absolute;left:1388px;top:488px;width:104px;height:104px;border-radius:50%;border:3px solid #BFF549;box-sizing:border-box;opacity:0;animation:ring 3.4s ease-out 1.8s infinite}
+@keyframes ring{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(3)}}
+.cv{display:flex;flex-direction:column;justify-content:center;height:100%;width:940px}
+.rule{width:120px;height:6px;border-radius:3px;background:#7B61FF;margin-top:44px}
+.row3.tight{margin-top:44px}
+.card.col.ic{padding:28px;gap:10px}
+.punch{margin-top:36px}
+.ill{position:relative;width:473px;height:200px;border-radius:18px;background:#0F0F19;overflow:hidden;margin-bottom:10px}
+.pp{position:absolute;width:36px;height:48px}
+.ph{position:absolute;left:9px;top:0;width:18px;height:18px;border-radius:50%;background:#5A5A6E}
+.pb{position:absolute;left:0;top:22px;width:36px;height:26px;border-radius:18px 18px 6px 6px;background:#5A5A6E}
+.pp.v .ph,.pp.v .pb{background:#7B61FF}
+.pp.l .ph,.pp.l .pb{background:#BFF549}
+.pp.bob{animation:bob 1.8s ease-in-out infinite alternate}
+.pp.bob.b{animation-delay:-.9s}
+@keyframes bob{from{transform:translateY(6px)}}
+.tk{position:absolute;width:84px;height:48px;border-radius:10px;background:#BFF549;animation:tk 3.2s ease-in-out infinite}
+.tkd{position:absolute;left:58px;top:8px;width:0;height:32px;border-left:3px dashed #0A0A12}
+.tkb{position:absolute;height:6px;border-radius:3px;background:#0A0A12}
+@keyframes tk{0%{opacity:0;transform:translateX(-30px)}25%{opacity:1;transform:translateX(-10px)}75%{opacity:1;transform:translateX(40px)}100%{opacity:0;transform:translateX(72px)}}
+.sys{position:absolute;width:132px;height:132px;box-sizing:border-box;border-radius:14px;background:#13131E;border:2px solid #7B61FF}
+.sd{position:absolute;width:8px;height:8px;border-radius:50%;background:#5A5A6E}
+.sr{position:absolute;height:12px;border-radius:6px;background:#2A2A3D;animation:rw 1.6s ease-in-out infinite alternate}
+.sr.v{background:#7B61FF;animation-delay:-.4s}
+.sr.b{animation-delay:-.8s}
+.sr.l{background:#BFF549;animation-delay:-1.2s}
+@keyframes rw{from{opacity:.3}}
+.ph1{position:absolute;box-sizing:border-box;border:3px solid #5A5A6E;border-radius:22px;background:#13131E}
+.bar{position:absolute;border-radius:4px;background:#3A3A50}
+.av{position:absolute;width:16px;height:16px;border-radius:50%;background:#7B61FF}
+.post{position:absolute;border-radius:10px;background:#7B61FF}
+.sun{position:absolute;left:58px;top:12px;width:18px;height:18px;border-radius:50%;background:#BFF549}
+.hr{position:absolute;width:28px;height:27px}
+.hc{position:absolute;top:1px;width:16px;height:16px;border-radius:50%}
+.hc.a{left:0}
+.hc.b{left:12px}
+.hq{position:absolute;left:6px;top:7px;width:16px;height:16px;transform:rotate(45deg)}
+.hr.l .hc,.hr.l .hq{background:#BFF549}
+.hr.p .hc,.hr.p .hq{background:#A08EFF}
+.hr.up{animation:up 3s ease-out infinite}
+.hr.up.u2{animation-delay:-1s}
+.hr.up.u3{animation-delay:-2s}
+@keyframes up{0%{opacity:0;transform:translateY(22px)}30%{opacity:1;transform:translateY(8px)}100%{opacity:0;transform:translateY(-26px)}}
+.bb{position:absolute;width:128px;height:50px;animation:bb 4s ease-in-out infinite}
+.bb.v{background:#7B61FF;border-radius:16px 16px 4px 16px}
+.bb.g{background:#2A2A3D;border-radius:16px 16px 16px 4px}
+.bb.d2{animation-delay:-2s}
+.bl{position:absolute;height:6px;border-radius:3px;background:#0A0A12;opacity:.55}
+.bb.g .bl{background:#9C9CB2}
+@keyframes bb{0%{opacity:0;transform:translateY(10px)}15%{opacity:1;transform:translateY(0)}75%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(0)}}
+.msg{position:absolute;border-radius:10px;background:#2A2A3D}
+.typ{position:absolute;width:66px;height:30px;border-radius:12px;background:#7B61FF}
+.td{position:absolute;top:11px;width:8px;height:8px;border-radius:50%;background:#0A0A12;animation:td 1.2s ease-in-out infinite}
+.td.t2{animation-delay:-1s}
+.td.t3{animation-delay:-.8s}
+@keyframes td{0%{opacity:.25}50%{opacity:1}100%{opacity:.25}}
+.fly{position:absolute;width:40px;height:36px;animation:fly 2.4s ease-in infinite}
+@keyframes fly{0%{opacity:0;transform:translateX(-18px)}30%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(44px)}}
+.pill{position:absolute;margin:0;font-size:24px;font-weight:600;line-height:40px;height:40px;text-align:center;border-radius:20px;white-space:nowrap;animation:pl 3.6s ease-out infinite}
+.pill.p1{background:#BFF549;color:#0B0B14}
+.pill.p2{background:#7B61FF;color:#0B0B14;animation-delay:-3.1s}
+.pill.p3{background:#2A2A3D;color:#F4F4F8;animation-delay:-2.6s}
+@keyframes pl{0%{opacity:0;transform:translateX(-36px)}18%{opacity:1;transform:translateX(0)}82%{opacity:1;transform:translateX(0)}100%{opacity:0;transform:translateX(0)}}
+.shw{position:relative;width:360px;height:360px;margin-bottom:44px}
+.rg{position:absolute;border-radius:50%;box-sizing:border-box;animation:br 3.2s ease-in-out infinite alternate}
+.rg.r3{left:0;top:0;width:360px;height:360px;border:2px solid #2A2A3D}
+.rg.r2{left:40px;top:40px;width:280px;height:280px;border:2px solid #4A3F99;animation-delay:-1s}
+.rg.r1{left:80px;top:80px;width:200px;height:200px;border:2px solid #7B61FF;background:#14132A;animation-delay:-2s}
+@keyframes br{from{opacity:.55;transform:scale(.95)}}
+.orb{position:absolute;left:0;top:0;width:360px;height:360px;animation:spin 16s linear infinite}
+.orb.o2{left:40px;top:40px;width:280px;height:280px;animation:spinr 11s linear infinite}
+@keyframes spin{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
+@keyframes spinr{from{transform:rotate(360deg)}to{transform:rotate(0deg)}}
+.od{position:absolute;left:172px;top:-8px;width:16px;height:16px;border-radius:50%;background:#BFF549}
+.od.v{left:132px;top:272px;background:#A08EFF}
+.shd{position:absolute}
+.lks{position:absolute;left:160px;top:140px;width:40px;height:48px;box-sizing:border-box;border:7px solid #BFF549;border-radius:20px}
+.lkb{position:absolute;left:148px;top:166px;width:64px;height:48px;border-radius:10px;background:#BFF549}
+.lkh{position:absolute;left:26px;top:13px;width:12px;height:12px;border-radius:50%;background:#0A0A12}
+.lkt{position:absolute;left:30px;top:22px;width:4px;height:13px;background:#0A0A12}
+.steps{display:flex;gap:8px;align-self:stretch;margin:4px 0 10px}
+.st{flex:1;height:10px;border-radius:5px;background:#2A2A3D}
+.st.on{background:#BFF549}
+.note{font-size:24px;line-height:1.4;color:#B4B4C8;margin-top:44px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:20px 32px;margin-top:56px}
+.logo{display:grid;grid-template-columns:repeat(5,1fr);grid-template-rows:repeat(5,1fr);place-items:center;flex:none}
+.dot{border-radius:50%;background:#7B61FF;animation:dot .55s cubic-bezier(.3,1.4,.5,1) both}
+.dot.small{background:#5A5A6E}
+.dot.core{background:#BFF549;animation:core .8s ease-out .75s both}
+.dot.w3{animation-delay:.05s}.dot.w2{animation-delay:.2s}.dot.w1{animation-delay:.38s}
+.logo.still .dot{animation:none}
+.cover .logo{margin-bottom:44px}
+@keyframes dot{from{opacity:0;transform:scale(0)}}
+@keyframes core{0%{opacity:0;transform:scale(0)}55%{opacity:1;transform:scale(1.8)}100%{opacity:1;transform:scale(1)}}
+@keyframes rise{from{opacity:0;transform:translateY(40px)}}
+.in1,.in2,.in3,.in4,.in5{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.in2{animation-delay:.1s}.in3{animation-delay:.22s}.in4{animation-delay:.5s}.in5{animation-delay:.7s}
+.cover .in3{animation-delay:.6s}.cover .in4{animation-delay:.8s}.cover .in5{animation-delay:.95s}
+.fragment{opacity:0;transform:translateY(28px);transition:opacity .5s ease,transform .5s ease,border-color .4s ease}
+.fragment.visible{opacity:1;transform:none}
+.card.fragment.visible.current-fragment,.node.fragment.visible.current-fragment{border-color:#7B61FF}
+.ill.w{width:756px;height:140px;background:#191926}
+.adc{position:absolute;width:110px;height:96px;box-sizing:border-box;border-radius:12px;background:#13131E;border:2px solid #5A5A6E}
+.pp.tw{animation:tw 3.6s ease-in-out infinite alternate}
+.pp.tw.b{animation-duration:4.8s;animation-delay:-1.5s}
+.pts{margin:6px 0 0;padding-left:30px;font-size:24px;line-height:1.4;color:#F4F4F8}
+.pts li{margin-top:8px}
+.pan.cx{border-color:#7B61FF}
+.punch.sm{font-size:44px}
+.wp{position:absolute;margin:0;white-space:nowrap}
+.wm.mono{font-size:320px}
+.wsp{height:136px}
+.mdot{position:absolute;border-radius:50%;background:#BFF549}
+.mdot.pop{animation:core .8s ease-out .5s both}
+.mvc{animation:mvc 1.5s cubic-bezier(.6,0,.2,1) both}
+.mvx{animation:mvx 1.5s cubic-bezier(.6,0,.2,1) both}
+.mvd{animation:mvd 1.5s cubic-bezier(.6,0,.2,1) both}
+@keyframes mvc{0%{transform:translate(680px,8px) scale(2.353)}25%{transform:translate(680px,8px) scale(2.353)}100%{transform:translate(0px,0px) scale(1)}}
+@keyframes mvx{0%{transform:translate(396px,8px) scale(2.353)}25%{transform:translate(396px,8px) scale(2.353)}100%{transform:translate(0px,0px) scale(1)}}
+@keyframes mvd{0%{transform:translate(-318px,57px) scale(.577)}25%{transform:translate(-318px,57px) scale(.577)}100%{transform:translate(0px,0px) scale(1)}}
+.j2,.j3,.j4,.j5{animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+.j2{animation-delay:1.25s}.j3{animation-delay:1.55s}.j4{animation-delay:1.7s}.j5{animation-delay:1.85s}
+.mj .mesh{animation-delay:1.2s}
+.join .dot.w3{animation-delay:1.25s}.join .dot.w2{animation-delay:1.4s}.join .dot.w1{animation-delay:1.55s}
+.join .dot.core{animation:none;opacity:0}
+.cover .ring{animation-delay:2.6s}
+.grid2.tight{gap:14px 32px;margin-top:36px}
+.card.sm{padding:18px 28px}
+.stg{animation:rise .6s cubic-bezier(.2,.7,.2,1) both;animation-delay:calc(var(--i) * 120ms)}
+.note.nt{margin-top:28px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:14px 24px;margin-top:36px}
+.grid3 .card{gap:16px}
+.grid3 .n{min-width:52px}
+.rdrow{display:flex;justify-content:space-between;margin-top:32px;padding:0 40px}
+.rdfone{display:flex;flex-direction:column;align-items:center;gap:18px;width:380px}
+.rdtela{width:266px;height:556px;box-sizing:border-box;padding:8px;border-radius:40px;background:#05050A;border:2px solid #3A3A50}
+.rdtela img{width:100%;height:100%;object-fit:cover;border-radius:31px;display:block}
+.rdvz{height:100%;border-radius:31px;background:#13131E;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;text-align:center}
+.rdnm{font-family:'Inter Tight',Arial,sans-serif;font-weight:700;font-size:36px;color:#F4F4F8}
+.rdvd{font-size:24px;line-height:1.3;color:#B4B4C8;width:180px}
+.rdlb{font-size:24px;font-weight:600;color:#F4F4F8;white-space:nowrap}
+.rdtag{font-size:24px;font-weight:700;padding:4px 14px;border-radius:999px;background:#2A2A3D;color:#B4B4C8;margin-left:8px}
+.rdtag.on{background:#BFF549;color:#0B0B14}
+</style></head><body><div id="st"><section id="abertura" class="cover" data-transition="fade">
+<p class="wm mono wp in1" style="left:757px;top:350px;width:170px">c</p>
+<p class="wm mono wp in2" style="left:921.4px;top:350px;width:172px"><span class="x">x</span></p>
+<div class="mdot pop" style="left:1092px;top:567px;width:60px;height:60px"></div>
+</section><section id="cover" class="cover" data-transition="fade">
+<div class="mj"><div class="mesh"><div class="md" style="left:950px;top:290px;width:20px;height:20px;opacity:0.10"></div><div class="md" style="left:950px;top:410px;width:21px;height:21px;opacity:0.14"></div><div class="md tw" style="left:950px;top:530px;width:21px;height:21px;opacity:0.15"></div><div class="md" style="left:950px;top:650px;width:21px;height:21px;opacity:0.14"></div><div class="md" style="left:950px;top:770px;width:20px;height:20px;opacity:0.10"></div><div class="md" style="left:1070px;top:170px;width:20px;height:20px;opacity:0.12"></div><div class="md" style="left:1069px;top:289px;width:22px;height:22px;opacity:0.19"></div><div class="md tw" style="left:1069px;top:409px;width:23px;height:23px;opacity:0.24"></div><div class="md" style="left:1069px;top:529px;width:23px;height:23px;opacity:0.26"></div><div class="md" style="left:1069px;top:649px;width:23px;height:23px;opacity:0.24"></div><div class="md" style="left:1069px;top:769px;width:22px;height:22px;opacity:0.19"></div><div class="md tw" style="left:1070px;top:890px;width:20px;height:20px;opacity:0.12"></div><div class="md" style="left:1190px;top:50px;width:20px;height:20px;opacity:0.10"></div><div class="md" style="left:1189px;top:169px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:1189px;top:889px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:1190px;top:1010px;width:20px;height:20px;opacity:0.10"></div><div class="md" style="left:1310px;top:50px;width:21px;height:21px;opacity:0.14"></div><div class="md tw" style="left:1309px;top:169px;width:23px;height:23px;opacity:0.24"></div><div class="md" style="left:1309px;top:889px;width:23px;height:23px;opacity:0.24"></div><div class="md" style="left:1310px;top:1010px;width:21px;height:21px;opacity:0.14"></div><div class="md tw" style="left:1430px;top:50px;width:21px;height:21px;opacity:0.15"></div><div class="md" style="left:1429px;top:169px;width:23px;height:23px;opacity:0.26"></div><div class="md" style="left:1429px;top:889px;width:23px;height:23px;opacity:0.26"></div><div class="md tw" style="left:1430px;top:1010px;width:21px;height:21px;opacity:0.15"></div><div class="md" style="left:1550px;top:50px;width:21px;height:21px;opacity:0.14"></div><div class="md" style="left:1549px;top:169px;width:23px;height:23px;opacity:0.24"></div><div class="md tw" style="left:1549px;top:889px;width:23px;height:23px;opacity:0.24"></div><div class="md" style="left:1550px;top:1010px;width:21px;height:21px;opacity:0.14"></div><div class="md" style="left:1670px;top:50px;width:20px;height:20px;opacity:0.10"></div><div class="md" style="left:1669px;top:169px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:1669px;top:889px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:1670px;top:1010px;width:20px;height:20px;opacity:0.10"></div><div class="md tw" style="left:1790px;top:170px;width:20px;height:20px;opacity:0.12"></div><div class="md" style="left:1789px;top:289px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:1789px;top:409px;width:23px;height:23px;opacity:0.24"></div><div class="md" style="left:1789px;top:529px;width:23px;height:23px;opacity:0.26"></div><div class="md tw" style="left:1789px;top:649px;width:23px;height:23px;opacity:0.24"></div><div class="md" style="left:1789px;top:769px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:1790px;top:890px;width:20px;height:20px;opacity:0.12"></div><div class="md" style="left:1910px;top:290px;width:20px;height:20px;opacity:0.10"></div><div class="md" style="left:1910px;top:410px;width:21px;height:21px;opacity:0.14"></div><div class="md tw" style="left:1910px;top:530px;width:21px;height:21px;opacity:0.15"></div><div class="md" style="left:1910px;top:650px;width:21px;height:21px;opacity:0.14"></div><div class="md" style="left:1910px;top:770px;width:20px;height:20px;opacity:0.10"></div></div></div>
+<div class="ring"></div>
+<div class="biglogo join"><div class="logo " style="width:600px;height:600px"><div class="dot med w3" style="width:65px;height:65px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot med w3" style="width:65px;height:65px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot big w1" style="width:89px;height:89px"></div><div class="dot small w1" style="width:31px;height:31px"></div><div class="dot big w1" style="width:89px;height:89px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot small w1" style="width:31px;height:31px"></div><div class="dot core w0" style="width:103px;height:103px"></div><div class="dot small w1" style="width:31px;height:31px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot big w1" style="width:89px;height:89px"></div><div class="dot small w1" style="width:31px;height:31px"></div><div class="dot big w1" style="width:89px;height:89px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot med w3" style="width:65px;height:65px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot small w2" style="width:31px;height:31px"></div><div class="dot med w3" style="width:65px;height:65px"></div></div></div>
+<div class="cv">
+<p class="eyebrow j3">Central de Comando</p>
+<div class="wsp"></div>
+<p class="tag j4">Inteligência de público que vira venda.</p>
+<div class="rule j5"></div>
+</div>
+<div class="mdot mvd" style="left:1388px;top:488px;width:104px;height:104px"></div>
+<p class="wm wp mvc" style="left:128px;top:434px;width:76px">c</p>
+<p class="wm wp j2" style="left:200.5px;top:434px;width:380px">rowde</p>
+<p class="wm wp mvx" style="left:575.4px;top:434px;width:74px"><span class="x">x</span></p>
+<p class="wm wp j2" style="left:667.2px;top:434px;width:180px">SA</p>
+<p class="foot j5">Apresentação da plataforma · Projeto piloto: Goiânia-GO</p>
+</section><section id="nome" class="" data-transition="fade">
+<div class="split">
+<div class="left"><p class="eyebrow in1">A marca · o nome</p><h1 class="wm big in2">crowde<span class="x">x</span> SA</h1><p class="lead in3">Um nome curto, que diz de quem a plataforma fala: o público.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n lime">crowd</p><div class="ct"><h3>Público, multidão</h3><p class="d">Do inglês. É a matéria-prima da plataforma: quem compra, quem vai, quem comenta.</p></div></div>
+<div class="card fragment"><p class="n vio">x</p><div class="ct"><h3>A letra em destaque</h3><p class="d">Na cor da marca. É a mesma forma que os pontos desenham no símbolo.</p></div></div>
+<div class="card fragment"><p class="n">SA</p><div class="ct"><h3>Sistema de Audiência</h3><p class="d">A sigla diz o que a plataforma é: um sistema para conhecer, acompanhar e ativar o público.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="marca" class="alt" data-transition="fade">
+<div class="split">
+<div class="left mid"><div class="logo " style="width:420px;height:420px"><div class="dot med w3" style="width:45px;height:45px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot med w3" style="width:45px;height:45px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot big w1" style="width:62px;height:62px"></div><div class="dot small w1" style="width:22px;height:22px"></div><div class="dot big w1" style="width:62px;height:62px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot small w1" style="width:22px;height:22px"></div><div class="dot core w0" style="width:72px;height:72px"></div><div class="dot small w1" style="width:22px;height:22px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot big w1" style="width:62px;height:62px"></div><div class="dot small w1" style="width:22px;height:22px"></div><div class="dot big w1" style="width:62px;height:62px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot med w3" style="width:45px;height:45px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot small w2" style="width:22px;height:22px"></div><div class="dot med w3" style="width:45px;height:45px"></div></div></div>
+<div class="right">
+<p class="eyebrow in1">A marca · o símbolo</p><h2 class="in2">Um público visto de cima</h2>
+<div class="stack tight">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>25 pontos em malha</h3><p class="d">Cada ponto é uma pessoa. Juntos, formam o público.</p></div></div>
+<div class="card fragment"><p class="n vio">02</p><div class="ct"><h3>Os pontos maiores desenham um X</h3><p class="d">O padrão que aparece quando os dados se organizam.</p></div></div>
+<div class="card fragment"><p class="n lime">03</p><div class="ct"><h3>O ponto central aceso</h3><p class="d">O foco: a pessoa certa, no meio da multidão.</p></div></div>
+</div>
+<div class="chips fragment"><p class="chip c1">Violeta #7B61FF</p><p class="chip c2">Lima #BFF549</p><p class="chip c3">Noite #0A0A12</p><p class="chip c4">Inter Tight</p></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="redes" class="" data-transition="fade">
+<p class="eyebrow in1">Redes sociais</p><h2 class="in2">A marca nas redes</h2>
+<div class="rdrow">
+<div class="rdfone stg" style="--i:3"><div class="rdtela"><img src="i/instagram.jpg" alt="Perfil @crowdexsa no Instagram: 3 posts, bio da Crowdex SA e as três publicações de apresentação"></div><p class="rdlb">Instagram <span class="rdtag on">Conta criada</span></p></div>
+<div class="rdfone stg" style="--i:4"><div class="rdtela"><img src="i/tiktok.png" alt="Perfil @crowdexsa no TikTok: bio da Crowdex SA e as três publicações de apresentação"></div><p class="rdlb">TikTok <span class="rdtag on">Conta criada</span></p></div>
+<div class="rdfone stg" style="--i:5"><div class="rdtela"><img src="i/facebook2.png" alt="Página Crowdex SA no Facebook: capa com a marca, categoria Empresa de software e a primeira publicação"></div><p class="rdlb">Facebook <span class="rdtag on">Conta criada</span></p></div>
+<div class="rdfone stg" style="--i:6"><div class="rdtela"><img src="i/youtube.png" alt="Canal Crowdex SA no YouTube, @crowdexsa: capa com a marca e a descrição da plataforma, ainda sem vídeos"></div><p class="rdlb">YouTube <span class="rdtag on">Conta criada</span></p></div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="feito" class="" data-transition="fade">
+<p class="eyebrow in1">Atualização do projeto</p><h2 class="in2">O que fizemos desde o último encontro</h2>
+<div class="grid3">
+<div class="card sm stg" style="--i:2"><p class="n lime">01</p><div class="ct"><h3>Estudos de caso</h3><p class="d">Referências analisadas para orientar a plataforma.</p></div></div>
+<div class="card sm stg" style="--i:3"><p class="n lime">02</p><div class="ct"><h3>Marca e identidade visual</h3><p class="d">Nome, símbolo, cores e tipografia definidos.</p></div></div>
+<div class="card sm stg" style="--i:4"><p class="n lime">03</p><div class="ct"><h3>Domínio registrado</h3><p class="d">crowdexsa.com.br, registrado no Registro.br.</p></div></div>
+<div class="card sm stg" style="--i:5"><p class="n lime">04</p><div class="ct"><h3>Site publicado</h3><p class="d">Página de apresentação da Crowdex SA no ar.</p></div></div>
+<div class="card sm stg" style="--i:6"><p class="n lime">05</p><div class="ct"><h3>Redes sociais da marca</h3><p class="d">Instagram, TikTok, Facebook e YouTube criados.</p></div></div>
+<div class="card sm stg" style="--i:7"><p class="n lime">06</p><div class="ct"><h3>Apresentação do projeto</h3><p class="d">Este material, para alinhar todos os envolvidos.</p></div></div>
+<div class="card sm stg" style="--i:8"><p class="n lime">07</p><div class="ct"><h3>Plataforma para Mac</h3><p class="d">Instalada e em testes, atualizada com frequência.</p></div></div>
+<div class="card sm stg" style="--i:9"><p class="n lime">08</p><div class="ct"><h3>Versões Windows e mobile</h3><p class="d">Pacote Windows gerado; versão mobile iniciada.</p></div></div>
+<div class="card sm stg" style="--i:10"><p class="n lime">09</p><div class="ct"><h3>Painel da Prefeitura</h3><p class="d">Visão do cliente piloto, criada na plataforma.</p></div></div>
+</div>
+<p class="note nt stg" style="--i:11">Onde estamos agora: plataforma funcionando no Mac, em testes, à espera da ligação com as fontes reais.</p>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="feito2" class="alt" data-transition="fade">
+<p class="eyebrow in1">Atualização do projeto · plataforma</p><h2 class="in2">O que construímos dentro da plataforma</h2>
+<div class="grid2 tight">
+<div class="card sm stg" style="--i:2"><p class="n lime">10</p><div class="ct"><h3>Painéis da Central de Comando</h3><p class="d">Indicadores, globo 3D, feed ao vivo e alertas.</p></div></div>
+<div class="card sm stg" style="--i:3"><p class="n lime">11</p><div class="ct"><h3>Banco de Dados</h3><p class="d">Cadastro de pessoas, com importação sem duplicar.</p></div></div>
+<div class="card sm stg" style="--i:4"><p class="n lime">12</p><div class="ct"><h3>Gerenciador de campanhas</h3><p class="d">Públicos, criação de campanha e análise por canal.</p></div></div>
+<div class="card sm stg" style="--i:5"><p class="n lime">13</p><div class="ct"><h3>Escuta social e Ouvidoria</h3><p class="d">Mapa de Problemas e histórico de atendimento.</p></div></div>
+<div class="card sm stg" style="--i:6"><p class="n lime">14</p><div class="ct"><h3>IA CrowdexSA</h3><p class="d">Assistente com várias IAs, por chave ou internas.</p></div></div>
+<div class="card sm stg" style="--i:7"><p class="n lime">15</p><div class="ct"><h3>Análise de perfis e posts</h3><p class="d">Testada no Instagram real, várias ao mesmo tempo.</p></div></div>
+<div class="card sm stg" style="--i:8"><p class="n lime">16</p><div class="ct"><h3>Segurança de acesso</h3><p class="d">Duas etapas, bloqueio por tentativas e permissões.</p></div></div>
+<div class="card sm stg" style="--i:9"><p class="n lime">17</p><div class="ct"><h3>Atualizações e cópia dos dados</h3><p class="d">Atualização sem reinstalar e cópia com senha.</p></div></div>
+</div>
+<p class="note nt stg" style="--i:11">Tudo isso já funciona na versão para Mac; os painéis ainda usam dados de demonstração.</p>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="porque" class="" data-transition="fade">
+<p class="eyebrow in1">Por que foi criada</p><h2 class="in2">O público deixa rastros em todo lugar.<br>Faltava juntar.</h2>
+<div class="row3 tight">
+<div class="card col ic fragment"><div class="ill"><div class="tk" style="left:190px;top:76px"><div class="tkd"></div><div class="tkb" style="left:12px;top:14px;width:32px"></div><div class="tkb" style="left:12px;top:28px;width:22px"></div></div><div class="pp " style="left:30px;top:46px"><div class="ph"></div><div class="pb"></div></div><div class="pp v" style="left:74px;top:46px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:118px;top:46px"><div class="ph"></div><div class="pb"></div></div><div class="pp v bob" style="left:52px;top:100px"><div class="ph"></div><div class="pb"></div></div><div class="pp l bob b" style="left:96px;top:100px"><div class="ph"></div><div class="pb"></div></div><div class="sys" style="left:316px;top:34px"><div class="sd" style="left:12px;top:12px"></div><div class="sd" style="left:26px;top:12px"></div><div class="sd" style="left:40px;top:12px"></div><div class="sr " style="left:12px;top:36px;width:104px"></div><div class="sr v" style="left:12px;top:60px;width:72px"></div><div class="sr b" style="left:12px;top:84px;width:90px"></div><div class="sr l" style="left:12px;top:108px;width:56px"></div></div></div><h3>Ingressos em um sistema</h3><p class="d">Quem comprou, quanto pagou e quem entrou ficam na bilheteria.</p></div>
+<div class="card col ic fragment"><div class="ill"><div class="ph1" style="left:176px;top:14px;width:120px;height:172px"><div class="bar" style="left:42px;top:8px;width:30px;height:5px"></div><div class="av" style="left:12px;top:24px"></div><div class="bar" style="left:36px;top:29px;width:44px;height:6px"></div><div class="post" style="left:12px;top:48px;width:90px;height:62px"><div class="sun"></div></div><div class="hr l" style="left:12px;top:120px"><div class="hc a"></div><div class="hc b"></div><div class="hq"></div></div><div class="bar" style="left:48px;top:128px;width:54px;height:6px"></div><div class="bar" style="left:12px;top:150px;width:78px;height:6px"></div></div><div class="bb v" style="left:22px;top:30px"><div class="bl" style="left:16px;top:15px;width:84px"></div><div class="bl" style="left:16px;top:29px;width:56px"></div></div><div class="bb g d2" style="left:322px;top:100px"><div class="bl" style="left:16px;top:15px;width:70px"></div><div class="bl" style="left:16px;top:29px;width:92px"></div></div><div class="hr l up" style="left:84px;top:122px"><div class="hc a"></div><div class="hc b"></div><div class="hq"></div></div><div class="hr p up u2" style="left:124px;top:150px"><div class="hc a"></div><div class="hc b"></div><div class="hq"></div></div><div class="hr p up u3" style="left:366px;top:40px"><div class="hc a"></div><div class="hc b"></div><div class="hq"></div></div><div class="hr l up u2" style="left:412px;top:60px"><div class="hc a"></div><div class="hc b"></div><div class="hq"></div></div></div><h3>Conversa em outro</h3><p class="d">O que as pessoas dizem e pedem fica espalhado no Instagram, TikTok, X, YouTube e Facebook.</p></div>
+<div class="card col ic fragment"><div class="ill"><div class="ph1" style="left:40px;top:14px;width:110px;height:172px"><div class="bar" style="left:37px;top:8px;width:30px;height:5px"></div><div class="msg" style="left:12px;top:28px;width:64px;height:22px"></div><div class="typ" style="left:26px;top:62px"><div class="td" style="left:14px"></div><div class="td t2" style="left:29px"></div><div class="td t3" style="left:44px"></div></div><div class="bar" style="left:10px;top:112px;width:84px;height:8px"></div><div class="bar" style="left:10px;top:127px;width:84px;height:8px"></div><div class="bar" style="left:10px;top:142px;width:84px;height:8px"></div></div><div class="fly" style="left:176px;top:82px"><div class="" style="width:40px;height:36px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:100%;display:block"><path d="M0 40 L100 0 L62 100 L46 58 Z" fill="#BFF549"/></svg></div></div><p class="pill p1" style="left:262px;top:20px;width:156px">WhatsApp</p><p class="pill p2" style="left:302px;top:80px;width:122px">E-mail</p><p class="pill p3" style="left:262px;top:140px;width:96px">SMS</p></div><h3>Comunicação em outro</h3><p class="d">WhatsApp, e-mail, SMS e anúncios saem de ferramentas separadas.</p></div>
+</div>
+<p class="punch fragment">Resultado: decisões tomadas sem enxergar o público inteiro.</p>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="diferencial" class="alt" data-transition="fade">
+<p class="eyebrow in1">O diferencial</p><h2 class="in2">Anunciar para perfis ou falar com pessoas</h2>
+<div class="row3 tight">
+<div class="card col ic pan fragment"><div class="ill w"><div class="adc" style="left:40px;top:22px"><div class="post" style="left:10px;top:10px;width:86px;height:42px"><div class="sun" style="left:60px;top:10px"></div></div><div class="bar" style="left:10px;top:62px;width:62px;height:6px"></div><div class="bar" style="left:10px;top:76px;width:40px;height:6px"></div></div><div class="fly" style="left:190px;top:52px"><div class="" style="width:40px;height:36px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:100%;display:block"><path d="M0 40 L100 0 L62 100 L46 58 Z" fill="#9C9CB2"/></svg></div></div><div class="pp " style="left:300px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:352px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:404px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:456px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:508px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:560px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:612px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:664px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:300px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:352px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:404px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:456px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:508px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:560px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:612px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:664px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp v tw" style="left:352px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp v tw b" style="left:560px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp v tw b" style="left:456px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp v tw" style="left:664px;top:76px"><div class="ph"></div><div class="pb"></div></div></div><h3>Gerenciador de Anúncios da Meta</h3><p class="d">Mídia paga para perfis, dentro das redes da Meta.</p>
+<ul class="pts"><li>Segmenta por idade, gênero, cidade e interesses</li><li>Mostra anúncios no Facebook, Instagram e Messenger</li><li>Define objetivo, orçamento e período da campanha</li><li>Mede alcance, cliques e custo por resultado</li></ul></div>
+<div class="card col ic pan cx fragment"><div class="ill w"><div class="sys" style="left:40px;top:4px"><div class="sd" style="left:12px;top:12px"></div><div class="sd" style="left:26px;top:12px"></div><div class="sd" style="left:40px;top:12px"></div><div class="sr " style="left:12px;top:36px;width:104px"></div><div class="sr v" style="left:12px;top:60px;width:72px"></div><div class="sr b" style="left:12px;top:84px;width:90px"></div><div class="sr l" style="left:12px;top:108px;width:56px"></div></div><p class="pill p1" style="left:214px;top:8px;width:156px">WhatsApp</p><p class="pill p2" style="left:266px;top:50px;width:122px">E-mail</p><p class="pill p3" style="left:214px;top:92px;width:96px">SMS</p><div class="pp v" style="left:470px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp l bob" style="left:522px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp v bob b" style="left:574px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:626px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp l" style="left:678px;top:14px"><div class="ph"></div><div class="pb"></div></div><div class="pp v bob b" style="left:470px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp " style="left:522px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp l" style="left:574px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp v" style="left:626px;top:76px"><div class="ph"></div><div class="pb"></div></div><div class="pp l bob" style="left:678px;top:76px"><div class="ph"></div><div class="pb"></div></div></div><h3 class="wm sm">crowde<span class="x">x</span> SA</h3><p class="d">Comunicação direta com o público do próprio projeto.</p>
+<ul class="pts"><li>Parte do público real: quem comprou, foi e comentou</li><li>Segmenta por evento, bairro, perfil e comportamento</li><li>Fala direto por WhatsApp, e-mail e SMS, com quem autorizou</li><li>Com acesso à conta do cliente, direciona melhor os anúncios</li></ul></div>
+</div>
+<p class="punch sm fragment">Os dois se somam: o público real deixa o disparo e o anúncio mais certeiros.</p>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="objetivo" class="accent" data-transition="push">
+<div class="center left-al">
+<p class="eyebrow dark in1">O objetivo</p>
+<h2 class="state in2">Reunir tudo o que se sabe sobre o público em uma única tela e transformar isso em ação.</h2>
+<p class="lead dark in3">Inteligência de público que vira venda.</p>
+</div>
+</section><section id="como" class="alt" data-transition="fade">
+<p class="eyebrow in1">Como funciona</p><h2 class="in2">Das fontes à ação</h2>
+<div class="flow">
+<div class="lane"><p class="lt">Fontes</p>
+<div class="node fragment"><h3>Bilhetagem</h3><p class="d">Compras, valores e entradas</p></div><div class="node fragment"><h3>Escuta social e comunicação</h3><p class="d">O que o público diz e responde</p></div><div class="node fragment"><h3>Inteligência artificial</h3><p class="d">Leitura e cruzamento automático</p></div><div class="node fragment"><h3>Redes, links e arquivos</h3><p class="d">Perfis, publicações e documentos</p></div>
+</div>
+<div class="arr fragment" style=""><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:100%;display:block"><path d="M0 25 L60 25 L60 0 L100 50 L60 100 L60 75 L0 75 Z" fill="#7B61FF"/></svg></div>
+<div class="hub fragment"><div class="logo still" style="width:150px;height:150px"><div class="dot med w3" style="width:16px;height:16px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot med w3" style="width:16px;height:16px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot big w1" style="width:22px;height:22px"></div><div class="dot small w1" style="width:8px;height:8px"></div><div class="dot big w1" style="width:22px;height:22px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot small w1" style="width:8px;height:8px"></div><div class="dot core w0" style="width:26px;height:26px"></div><div class="dot small w1" style="width:8px;height:8px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot big w1" style="width:22px;height:22px"></div><div class="dot small w1" style="width:8px;height:8px"></div><div class="dot big w1" style="width:22px;height:22px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot med w3" style="width:16px;height:16px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot small w2" style="width:8px;height:8px"></div><div class="dot med w3" style="width:16px;height:16px"></div></div><h3 class="wm sm">crowde<span class="x">x</span> SA</h3><p class="d">Junta, organiza e mostra</p></div>
+<div class="arr fragment" style=""><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:100%;display:block"><path d="M0 25 L60 25 L60 0 L100 50 L60 100 L60 75 L0 75 Z" fill="#BFF549"/></svg></div>
+<div class="lane"><p class="lt">Resultado</p>
+<div class="node fragment"><h3>Painéis ao vivo</h3><p class="d">Público, eventos e operação</p></div><div class="node fragment"><h3>Públicos segmentados</h3><p class="d">Filtros que viram listas</p></div><div class="node fragment"><h3>Campanhas</h3><p class="d">WhatsApp, e-mail, SMS e anúncios</p></div><div class="node fragment"><h3>Relatórios</h3><p class="d">Perfis, posts e prestação de contas</p></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="central" class="" data-transition="fade">
+<div class="split">
+<div class="left"><p class="eyebrow in1">A plataforma · visão</p><h2 class="in2">Central de Comando</h2><p class="lead in3">A tela de abertura: tudo o que está acontecendo, em um só lugar.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Indicadores animados</h3><p class="d">Os principais números do público e dos eventos, atualizados na tela.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>Globo 3D até o bairro</h3><p class="d">Do mundo ao bairro: o mapa aproxima e mostra de onde vem o público.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>Feed ao vivo</h3><p class="d">Novos cadastros, entradas e menções aparecem conforme chegam.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Alertas</h3><p class="d">Avisos quando algo sai do normal, como um local perto da lotação.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="publico" class="alt" data-transition="fade">
+<div class="split">
+<div class="left"><p class="eyebrow in1">A plataforma · visão</p><h2 class="in2">Quem é o público</h2><p class="lead in3">Perfil de Público e Banco de Dados: o retrato e o cadastro.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Perfil agregado</h3><p class="d">Idade, gênero, locais mais frequentes, interesses e frequência.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>Banco de Dados</h3><p class="d">Cadastro de pessoas de todas as fontes, com ficha individual.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>Importação sem duplicar</h3><p class="d">Arquivos e integrações entram e são mesclados ao que já existe.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Acesso controlado</h3><p class="d">Dados pessoais completos só para quem tem permissão.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="eventos" class="" data-transition="fade">
+<div class="split">
+<div class="left"><p class="eyebrow in1">A plataforma · operação</p><h2 class="in2">Eventos e operação</h2><p class="lead in3">O dia do evento, do portão à segurança.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Lotação ao vivo</h3><p class="d">Ocupação em tempo real, com alerta acima de 85%.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>Entradas por hora e portão</h3><p class="d">Onde e quando o público chega, para ajustar a operação.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>Segurança e Operação</h3><p class="d">Catracas, filas e ocorrências, com protocolo e situação.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Ranking e satisfação</h3><p class="d">Comparação entre eventos e a avaliação do público.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="escuta" class="alt" data-transition="fade">
+<div class="split">
+<div class="left"><p class="eyebrow in1">A plataforma · operação</p><h2 class="in2">Ouvir o público</h2><p class="lead in3">Escuta Social, Ouvidoria Digital e Mapa de Problemas.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Temas e sentimento</h3><p class="d">O que se fala, em que tom e como isso muda no tempo.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>Alerta de crise</h3><p class="d">Sinal quando um assunto negativo começa a crescer.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>Ouvidoria Digital</h3><p class="d">Cada demanda segue de aberta a resolvida, com aviso ao cidadão.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Mapa de Problemas</h3><p class="d">As demandas localizadas por bairro.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="campanhas" class="" data-transition="fade">
+<div class="split">
+<div class="left"><p class="eyebrow in1">A plataforma · ação</p><h2 class="in2">Do público à campanha</h2><p class="lead in3">Planejamento, Públicos, Campanha e Análise de Campanhas.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Planejamento</h3><p class="d">Recomendações de evento: público, bairro, artista e potencial.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>Públicos</h3><p class="d">Filtros combináveis mostram quantas pessoas e qual o perfil.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>Campanha</h3><p class="d">Criador em 4 etapas para WhatsApp, e-mail, SMS e anúncios.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Análise</h3><p class="d">Funil por canal, custo por resultado e comparativos.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="ia" class="" data-transition="fade">
+<div class="split">
+<div class="left"><p class="eyebrow in1">Inteligência e automação</p><h2 class="in2">Inteligência</h2><p class="lead in3">Um assistente dentro da plataforma, com a IA que você escolher.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Conversa com o sistema</h3><p class="d">Peça em linguagem natural; as conversas ficam salvas.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>IAs por chave</h3><p class="d">Claude, OpenAI, Gemini, Grok e outros serviços, com teste de conexão.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>IAs internas</h3><p class="d">Modelos que rodam no próprio computador, sem enviar nada para fora.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Cérebro do sistema</h3><p class="d">Memórias e aprendizados que o sistema guarda e reaproveita.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="analisar" class="alt" data-transition="fade">
+<div class="split">
+<div class="left"><p class="eyebrow in1">Inteligência e automação</p><h2 class="in2">Analisar perfis e posts</h2><p class="lead in3">Digite o @ ou cole o link: o relatório se monta sozinho.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Analisar perfil</h3><p class="d">Últimas 6, 12, 24, 30 ou todas as publicações.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>Analisar post</h3><p class="d">Curtidas, comentários e quem interagiu em uma publicação.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>Relatórios que se completam</h3><p class="d">Uma nova análise complementa o relatório, sem duplicar.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Acompanhamento</h3><p class="d">Andamento na tela, com pausar, continuar e cancelar.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="seguranca" class="" data-transition="fade">
+<div class="split">
+<div class="left"><div class="shw in1"><div class="rg r3"></div><div class="rg r2"></div><div class="rg r1"></div><div class="orb o1"><div class="od"></div></div><div class="orb o2"><div class="od v"></div></div><div class="shd" style="left:112px;top:96px"><div class="" style="width:136px;height:164px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:100%;display:block"><path d="M50 0 L100 14 L100 50 Q100 86 50 100 Q0 86 0 50 L0 14 Z" fill="#7B61FF"/></svg></div></div><div class="shd" style="left:122px;top:108px"><div class="" style="width:116px;height:140px"><svg viewBox="0 0 100 100" preserveAspectRatio="none" style="width:100%;height:100%;display:block"><path d="M50 0 L100 14 L100 50 Q100 86 50 100 Q0 86 0 50 L0 14 Z" fill="#0A0A12"/></svg></div></div><div class="lks"></div><div class="lkb"><div class="lkh"></div><div class="lkt"></div></div></div><p class="eyebrow in1">Base da plataforma</p><h2 class="in2">Dados protegidos</h2><p class="lead in3">Proteção em camadas, do acesso à atualização.</p></div>
+<div class="stack">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Servidor dedicado</h3><p class="d">O plano é guardar os dados em um servidor só do projeto, separado de outros sistemas.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>Contas e permissões</h3><p class="d">Cada usuário vê só as páginas e serviços liberados pelo MASTER.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>Chaves e cópias cifradas</h3><p class="d">Chaves de IA protegidas pelo sistema; cópia dos dados com senha.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Atualização conferida</h3><p class="d">Antes de instalar, o programa confere a assinatura e recusa o que não vier do publicador oficial.</p></div></div>
+</div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="estado" class="alt" data-transition="fade">
+<p class="eyebrow in1">Onde estamos</p><h2 class="in2">Em desenvolvimento, já funcionando</h2>
+<div class="row3">
+<div class="card col stat fragment"><p class="big-n">Mac</p><div class="steps"><div class="st on"></div><div class="st on"></div><div class="st on"></div><div class="st"></div></div><h3>Versão 1.23, em testes</h3><p class="d">Instalada e em uso, com atualização sem reinstalar.</p></div>
+<div class="card col stat fragment"><p class="big-n">Windows</p><div class="steps"><div class="st on"></div><div class="st on"></div><div class="st"></div><div class="st"></div></div><h3>Primeira versão gerada</h3><p class="d">Pacote pronto, ainda não testado em um computador Windows.</p></div>
+<div class="card col stat fragment"><p class="big-n">Mobile</p><div class="steps"><div class="st on"></div><div class="st"></div><div class="st"></div><div class="st"></div></div><h3>Primeira versão planejada</h3><p class="d">Ainda não existe: entra em desenvolvimento nas próximas etapas.</p></div>
+</div>
+<p class="note fragment">Projeto piloto em Goiânia: painéis com dados de demonstração, até as fontes reais serem ligadas.</p>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="proximos" class="" data-transition="fade">
+<p class="eyebrow in1">Próximos passos</p><h2 class="in2">O que vem agora</h2>
+<div class="grid2">
+<div class="card fragment"><p class="n">01</p><div class="ct"><h3>Ligar as fontes reais</h3><p class="d">Conectar bilhetagem, escuta social e canais de comunicação.</p></div></div>
+<div class="card fragment"><p class="n">02</p><div class="ct"><h3>Concluir os testes no Mac</h3><p class="d">Fechar os testes da versão para Mac.</p></div></div>
+<div class="card fragment"><p class="n">03</p><div class="ct"><h3>Finalizar a versão para Windows</h3><p class="d">Testar em um computador Windows e gerar o instalador.</p></div></div>
+<div class="card fragment"><p class="n">04</p><div class="ct"><h3>Finalizar a versão mobile</h3><p class="d">Desenvolver a primeira versão para celular.</p></div></div>
+<div class="card fragment"><p class="n">05</p><div class="ct"><h3>Servidor dedicado</h3><p class="d">Levar os dados do computador para um servidor do projeto.</p></div></div>
+<div class="card fragment"><p class="n">06</p><div class="ct"><h3>Entregar o Painel da Prefeitura</h3><p class="d">A visão do cliente piloto, sem as áreas internas.</p></div></div>
+</div>
+<p class="foot">crowdex SA · Central de Comando</p>
+</section><section id="fecho" class="cover" data-transition="fade">
+<div class="mesh"><div class="md v" style="left:-17px;top:43px;width:34px;height:34px;opacity:0.90"></div><div class="md" style="left:-11px;top:169px;width:22px;height:22px;opacity:0.40"></div><div class="md" style="left:-11px;top:289px;width:22px;height:22px;opacity:0.31"></div><div class="md" style="left:-11px;top:409px;width:22px;height:22px;opacity:0.24"></div><div class="md tw" style="left:-11px;top:529px;width:22px;height:22px;opacity:0.22"></div><div class="md" style="left:-11px;top:649px;width:22px;height:22px;opacity:0.24"></div><div class="md" style="left:-11px;top:769px;width:22px;height:22px;opacity:0.31"></div><div class="md" style="left:-11px;top:889px;width:22px;height:22px;opacity:0.40"></div><div class="md v" style="left:-17px;top:1003px;width:34px;height:34px;opacity:0.90"></div><div class="md" style="left:109px;top:49px;width:22px;height:22px;opacity:0.42"></div><div class="md" style="left:109px;top:169px;width:22px;height:22px;opacity:0.32"></div><div class="md" style="left:109px;top:289px;width:22px;height:22px;opacity:0.21"></div><div class="md" style="left:109px;top:409px;width:22px;height:22px;opacity:0.14"></div><div class="md tw b" style="left:109px;top:529px;width:22px;height:22px;opacity:0.12"></div><div class="md" style="left:109px;top:649px;width:22px;height:22px;opacity:0.14"></div><div class="md" style="left:109px;top:769px;width:22px;height:22px;opacity:0.21"></div><div class="md" style="left:109px;top:889px;width:22px;height:22px;opacity:0.32"></div><div class="md" style="left:109px;top:1009px;width:22px;height:22px;opacity:0.42"></div><div class="md" style="left:229px;top:49px;width:22px;height:22px;opacity:0.38"></div><div class="md v" style="left:223px;top:163px;width:34px;height:34px;opacity:0.54"></div><div class="md" style="left:229px;top:289px;width:22px;height:22px;opacity:0.12"></div><div class="md" style="left:229px;top:409px;width:22px;height:22px;opacity:0.05"></div><div class="md" style="left:229px;top:649px;width:22px;height:22px;opacity:0.05"></div><div class="md" style="left:229px;top:769px;width:22px;height:22px;opacity:0.12"></div><div class="md v" style="left:223px;top:883px;width:34px;height:34px;opacity:0.54"></div><div class="md" style="left:229px;top:1009px;width:22px;height:22px;opacity:0.38"></div><div class="md" style="left:349px;top:49px;width:22px;height:22px;opacity:0.32"></div><div class="md" style="left:349px;top:169px;width:22px;height:22px;opacity:0.17"></div><div class="md" style="left:349px;top:889px;width:22px;height:22px;opacity:0.17"></div><div class="md" style="left:349px;top:1009px;width:22px;height:22px;opacity:0.32"></div><div class="md" style="left:469px;top:49px;width:22px;height:22px;opacity:0.26"></div><div class="md" style="left:469px;top:169px;width:22px;height:22px;opacity:0.10"></div><div class="md" style="left:469px;top:889px;width:22px;height:22px;opacity:0.10"></div><div class="md" style="left:469px;top:1009px;width:22px;height:22px;opacity:0.26"></div><div class="md" style="left:589px;top:49px;width:22px;height:22px;opacity:0.22"></div><div class="md" style="left:589px;top:169px;width:22px;height:22px;opacity:0.05"></div><div class="md" style="left:589px;top:889px;width:22px;height:22px;opacity:0.05"></div><div class="md" style="left:589px;top:1009px;width:22px;height:22px;opacity:0.22"></div><div class="md" style="left:709px;top:49px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:709px;top:1009px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:829px;top:49px;width:22px;height:22px;opacity:0.16"></div><div class="md" style="left:829px;top:1009px;width:22px;height:22px;opacity:0.16"></div><div class="md" style="left:949px;top:49px;width:22px;height:22px;opacity:0.16"></div><div class="md" style="left:949px;top:1009px;width:22px;height:22px;opacity:0.16"></div><div class="md" style="left:1069px;top:49px;width:22px;height:22px;opacity:0.16"></div><div class="md" style="left:1069px;top:1009px;width:22px;height:22px;opacity:0.16"></div><div class="md" style="left:1189px;top:49px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:1189px;top:1009px;width:22px;height:22px;opacity:0.19"></div><div class="md" style="left:1309px;top:49px;width:22px;height:22px;opacity:0.22"></div><div class="md" style="left:1309px;top:169px;width:22px;height:22px;opacity:0.05"></div><div class="md" style="left:1309px;top:889px;width:22px;height:22px;opacity:0.05"></div><div class="md" style="left:1309px;top:1009px;width:22px;height:22px;opacity:0.22"></div><div class="md" style="left:1429px;top:49px;width:22px;height:22px;opacity:0.26"></div><div class="md" style="left:1429px;top:169px;width:22px;height:22px;opacity:0.10"></div><div class="md" style="left:1429px;top:889px;width:22px;height:22px;opacity:0.10"></div><div class="md" style="left:1429px;top:1009px;width:22px;height:22px;opacity:0.26"></div><div class="md" style="left:1549px;top:49px;width:22px;height:22px;opacity:0.32"></div><div class="md" style="left:1549px;top:169px;width:22px;height:22px;opacity:0.17"></div><div class="md" style="left:1549px;top:889px;width:22px;height:22px;opacity:0.17"></div><div class="md" style="left:1549px;top:1009px;width:22px;height:22px;opacity:0.32"></div><div class="md" style="left:1669px;top:49px;width:22px;height:22px;opacity:0.38"></div><div class="md v" style="left:1663px;top:163px;width:34px;height:34px;opacity:0.54"></div><div class="md" style="left:1669px;top:289px;width:22px;height:22px;opacity:0.12"></div><div class="md" style="left:1669px;top:409px;width:22px;height:22px;opacity:0.05"></div><div class="md" style="left:1669px;top:649px;width:22px;height:22px;opacity:0.05"></div><div class="md" style="left:1669px;top:769px;width:22px;height:22px;opacity:0.12"></div><div class="md v" style="left:1663px;top:883px;width:34px;height:34px;opacity:0.54"></div><div class="md" style="left:1669px;top:1009px;width:22px;height:22px;opacity:0.38"></div><div class="md" style="left:1789px;top:49px;width:22px;height:22px;opacity:0.42"></div><div class="md" style="left:1789px;top:169px;width:22px;height:22px;opacity:0.32"></div><div class="md" style="left:1789px;top:289px;width:22px;height:22px;opacity:0.21"></div><div class="md" style="left:1789px;top:409px;width:22px;height:22px;opacity:0.14"></div><div class="md tw b" style="left:1789px;top:529px;width:22px;height:22px;opacity:0.12"></div><div class="md" style="left:1789px;top:649px;width:22px;height:22px;opacity:0.14"></div><div class="md" style="left:1789px;top:769px;width:22px;height:22px;opacity:0.21"></div><div class="md" style="left:1789px;top:889px;width:22px;height:22px;opacity:0.32"></div><div class="md" style="left:1789px;top:1009px;width:22px;height:22px;opacity:0.42"></div><div class="md v" style="left:1903px;top:43px;width:34px;height:34px;opacity:0.90"></div><div class="md" style="left:1909px;top:169px;width:22px;height:22px;opacity:0.40"></div><div class="md" style="left:1909px;top:289px;width:22px;height:22px;opacity:0.31"></div><div class="md" style="left:1909px;top:409px;width:22px;height:22px;opacity:0.24"></div><div class="md tw" style="left:1909px;top:529px;width:22px;height:22px;opacity:0.22"></div><div class="md" style="left:1909px;top:649px;width:22px;height:22px;opacity:0.24"></div><div class="md" style="left:1909px;top:769px;width:22px;height:22px;opacity:0.31"></div><div class="md" style="left:1909px;top:889px;width:22px;height:22px;opacity:0.40"></div><div class="md v" style="left:1903px;top:1003px;width:34px;height:34px;opacity:0.90"></div></div>
+<div class="center">
+<div class="logo " style="width:200px;height:200px"><div class="dot med w3" style="width:22px;height:22px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot med w3" style="width:22px;height:22px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot big w1" style="width:30px;height:30px"></div><div class="dot small w1" style="width:10px;height:10px"></div><div class="dot big w1" style="width:30px;height:30px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot small w1" style="width:10px;height:10px"></div><div class="dot core w0" style="width:34px;height:34px"></div><div class="dot small w1" style="width:10px;height:10px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot big w1" style="width:30px;height:30px"></div><div class="dot small w1" style="width:10px;height:10px"></div><div class="dot big w1" style="width:30px;height:30px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot med w3" style="width:22px;height:22px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot small w2" style="width:10px;height:10px"></div><div class="dot med w3" style="width:22px;height:22px"></div></div>
+<h1 class="wm in3">crowde<span class="x">x</span> SA</h1>
+<p class="tag in4">Inteligência de público que vira venda.</p>
+<p class="sub in5">Obrigado.</p>
+</div>
+</section></div><div id="pg"></div><script>(function(){var st=document.getElementById("st"),S=[].slice.call(st.children),pg=document.getElementById("pg"),n=0,f=0;
+function fit(){var k=Math.min(innerWidth/1920,innerHeight/1080);st.style.transform="scale("+k+") translate(-50%,-50%)"}
+function fr(s){return [].slice.call(s.querySelectorAll(".fragment"))}
+function paint(){var F=fr(S[n]);F.forEach(function(e,i){e.classList.toggle("visible",i<f);e.classList.toggle("current-fragment",i===f-1)});pg.textContent=(n+1)+" / "+S.length}
+function show(i,end){if(i<0||i>=S.length)return;S[n].classList.remove("on");n=i;f=end?fr(S[n]).length:0;paint();S[n].classList.add("on");try{history.replaceState(null,"","#"+(n+1))}catch(e){}}
+function next(){if(f<fr(S[n]).length){f++;paint()}else show(n+1)}
+function prev(){if(f>0){f--;paint()}else show(n-1,true)}
+addEventListener("keydown",function(e){var k=e.key;if(k==="ArrowRight"||k==="ArrowDown"||k==="PageDown"||k===" "||k==="Enter"){e.preventDefault();next()}
+else if(k==="ArrowLeft"||k==="ArrowUp"||k==="PageUp"||k==="Backspace"){e.preventDefault();prev()}
+else if(k==="Home")show(0);else if(k==="End")show(S.length-1);
+else if(k==="f"||k==="F"){var d=document;if(d.fullscreenElement)d.exitFullscreen();else if(d.documentElement.requestFullscreen)d.documentElement.requestFullscreen().catch(function(){})}});
+addEventListener("click",function(e){if(e.clientX<innerWidth*.25)prev();else next()});
+var x0=null;addEventListener("touchstart",function(e){x0=e.touches[0].clientX},{passive:true});
+addEventListener("touchend",function(e){if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;if(Math.abs(d)>40){e.preventDefault();d<0?next():prev()}});
+addEventListener("resize",fit);fit();var h=parseInt(location.hash.slice(1),10);n=0;S[0].classList.add("on");if(h>1&&h<=S.length)show(h-1);else paint()})();</script></body></html>
